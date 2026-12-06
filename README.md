@@ -1,7 +1,4 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Lucas Donega - github.com/lucasdonega" width="100%" />
-</p>
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&height=45&lines=Software+Development+Student;Building+useful+projects;Learning+something+new+every+day" alt="Typing animation" />
 </p>
 <p align="center">
